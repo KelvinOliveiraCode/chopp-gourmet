@@ -6,7 +6,7 @@
 
 ## O que é
 
-**Landing page de venda do Chopp Gourmet** — sobremesa gelada vendida por unidade (R$ 4,00) com **pagamento via Pix** embutido na página. Site estático (HTML + CSS + JS), sem backend, sem banco de dados.
+**Landing page de venda do Chopp Gourmet**, sobremesa gelada vendida por unidade (R$ 4,00) com **pagamento via Pix** embutido na página. Site estático (HTML + CSS + JS), sem backend, sem banco de dados.
 
 ## Status
 
@@ -14,11 +14,11 @@ Funcional e pronto para uso: landing com catálogo, modal de pagamento Pix (QR C
 
 ## Funcionalidades
 
-- **Catálogo de sabores**: 8 sabores (Leite Ninho, Tapioca, Chocolate, Morango, Maracujá, Abacate, Abacaxi, Coco), cada um a R$ 4,00.
-- **Modal de pagamento Pix**: QR Code, chave Pix em copia-e-cola e botão "Copiar" — copia o payload Pix copia-e-cola automaticamente ao abrir.
-- **Efeitos visuais**: sistema de partículas de neve (canvas), tilt 3D nos cards de sabor, animações de entrada com `IntersectionObserver` e animação de título.
-- **Acessibilidade por teclado**: `Escape` fecha o modal.
-- **Deploy no GitHub Pages**: workflow `pages.yml` (Pages + upload artifact + deploy).
+- Catálogo de sabores: 8 sabores (Leite Ninho, Tapioca, Chocolate, Morango, Maracujá, Abacate, Abacaxi, Coco), cada um a R$ 4,00.
+- Modal de pagamento Pix: QR Code, chave Pix em copia-e-cola e botão "Copiar", copia o payload Pix copia-e-cola automaticamente ao abrir.
+- Efeitos visuais: sistema de partículas de neve (canvas), tilt 3D nos cards de sabor, animações de entrada com `IntersectionObserver` e animação de título.
+- Acessibilidade por teclado: `Escape` fecha o modal.
+- Deploy no GitHub Pages: workflow `pages.yml` (Pages + upload artifact + deploy).
 
 ## Arquitetura
 
@@ -43,7 +43,7 @@ flowchart LR
 
 ## Estrutura do repositório
 
-```
+```text
 chopp-gourmet/
 ├── index.html      # landing page (catálogo + modal Pix)
 ├── script.js       # efeitos e lógica do modal (classes)
@@ -75,9 +75,9 @@ Site estático sem testes automatizados. O carregamento não depende de rede (se
 
 ## Decisões técnicas e trade-offs
 
-- **Static site sem backend**: custo zero de hospedagem (Pages) e abertura rápida; em troca, o pagamento é manual (o usuário copia o Pix) — não há gateway de pagamento de verdade.
-- **Chave Pix e QR embutidos no DOM/JS**: simples; em troca, para trocar a chave é preciso editar o código e redeployar.
-- **Efeitos em Canvas/CSS**: leve e sem dependências; em troca, efeitos extras por imagem animada em alguns navegadores.
+- Static site sem backend: custo zero de hospedagem (Pages) e abertura rápida; em troca, o pagamento é manual (o usuário copia o Pix), não há gateway de pagamento de verdade.
+- Chave Pix e QR embutidos no DOM/JS: simples; em troca, para trocar a chave é preciso editar o código e redeployar.
+- Efeitos em Canvas/CSS: leve e sem dependências; em troca, efeitos extras por imagem animada em alguns navegadores.
 
 ## Limitações conhecidas e roadmap
 

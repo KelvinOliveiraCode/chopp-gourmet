@@ -6,7 +6,7 @@
 
 ## What it is
 
-**A sales landing page for Chopp Gourmet** — a frozen dessert sold per unit (BRL 4.00) with **Pix payment embedded** in the page. A static site (HTML + CSS + JS), no backend, no database.
+**A sales landing page for Chopp Gourmet**, a frozen dessert sold per unit (BRL 4.00) with **Pix payment embedded** in the page. A static site (HTML + CSS + JS), no backend, no database.
 
 ## Status
 
@@ -14,11 +14,11 @@ Working and ready to use: catalog landing page, Pix payment modal (QR code + cop
 
 ## Features
 
-- **Flavor catalog**: 8 flavors (Leite Ninho, Tapioca, Chocolate, Morango, Maracujá, Abacate, Abacaxi, Coco), each BRL 4.00.
-- **Pix payment modal**: QR Code, pix-addressing in copy-and-paste form and a "Copy" button — it copies the Pix copy/paste payload automatically when the modal opens.
-- **Visual effects**: snow particle system (canvas), 3D tilt on the flavor cards, scroll-triggered entrance animations with `IntersectionObserver`, and a title animation.
-- **Keyboard accessibility**: `Escape` closes the modal.
-- **Deploy on GitHub Pages**: `pages.yml` workflow (Pages + upload artifact + deploy).
+- Flavor catalog: 8 flavors (Leite Ninho, Tapioca, Chocolate, Morango, Maracujá, Abacate, Abacaxi, Coco), each BRL 4.00.
+- Pix payment modal: QR Code, pix-addressing in copy-and-paste form and a "Copy" button, it copies the Pix copy/paste payload automatically when the modal opens.
+- Visual effects: snow particle system (canvas), 3D tilt on the flavor cards, scroll-triggered entrance animations with `IntersectionObserver`, and a title animation.
+- Keyboard accessibility: `Escape` closes the modal.
+- Deploy on GitHub Pages: `pages.yml` workflow (Pages + upload artifact + deploy).
 
 ## Architecture
 
@@ -43,7 +43,7 @@ flowchart LR
 
 ## Repository layout
 
-```
+```text
 chopp-gourmet/
 ├── index.html      # landing page (catalog + Pix modal)
 ├── script.js       # effects and modal logic (classes)
@@ -75,9 +75,9 @@ A static site with no automated tests. Loading does not depend on the network (n
 
 ## Technical decisions and trade-offs
 
-- **Backend-less static site**: zero hosting cost (Pages) and fast load; in exchange, the payment is manual (the user copies the Pix) — there is no real payment gateway.
-- **Pix key and QR embedded in the DOM/JS**: simple; in exchange, changing the key means editing the code and redeploying.
-- **Canvas/CSS effects**: light and dependency-free; in exchange, extra image-like animation in some browsers.
+- Backend-less static site: zero hosting cost (Pages) and fast load; in exchange, the payment is manual (the user copies the Pix), there is no real payment gateway.
+- Pix key and QR embedded in the DOM/JS: simple; in exchange, changing the key means editing the code and redeploying.
+- Canvas/CSS effects: light and dependency-free; in exchange, extra image-like animation in some browsers.
 
 ## Known limitations and roadmap
 
